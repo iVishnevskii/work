@@ -30,14 +30,14 @@ namespace Lb1
 		public Gender Gender { get; }
 
 		/// <summary>
-		/// Инициализирует новый экземпляр класса <see cref="Person"/>.
+		/// Инициализирует новый экземпляр класса <see cref="Person"/>
 		/// </summary>
-		/// <param name="firstName">Имя человека. Не может быть пустым или null.</param>
-		/// <param name="lastName">Фамилия человека. Не может быть пустым или null.</param>
+		/// <param name="firstName">Имя человека. Не может быть пустым или null </param>
+		/// <param name="lastName">Фамилия человека. Не может быть пустым или null </param>
 		/// <param name="age">Возраст человека. Не может быть отрицательным.</param>
 		/// <param name="gender">Пол человека.</param>
-		/// <exception cref="ArgumentNullException">Выбрасывается, если имя или фамилия равны null.</exception>
-		/// <exception cref="ArgumentOutOfRangeException">Выбрасывается, если возраст меньше нуля.</exception>
+		/// <exception cref="ArgumentNullException">Выбрасывается, если имя или фамилия равны null </exception>
+		/// <exception cref="ArgumentOutOfRangeException">Выбрасывается, если возраст меньше нуля </exception>
 		public Person(string firstName, string lastName, int age, Gender gender)
 		{
 			if (firstName == null)
@@ -64,7 +64,7 @@ namespace Lb1
 		/// <summary>
 		/// Возвращает строковое представление человека
 		/// </summary>
-		/// <returns>Строка, содержащая фамилию, имя, возраст и пол</returns>
+		/// <returns>Строка, содержащая фамилию, имя, возраст и пол </returns>
 		public override string ToString()
 		{
 			return $"{this.LastName} {this.FirstName}, Возраст: {this.Age}, Пол: {this.Gender}";

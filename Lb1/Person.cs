@@ -5,27 +5,27 @@ using System.Text;
 namespace Lb1
 {
 	/// <summary>
-	/// Представляет данные о человеке.
+	/// Представляет данные о человеке
 	/// </summary>
 	public sealed class Person
 	{
 		/// <summary>
-		/// Возвращает имя человека.
+		/// Возвращает имя человека
 		/// </summary>
 		public string FirstName { get; }
 
 		/// <summary>
-		/// Возвращает фамилию человека.
+		/// Возвращает фамилию человека
 		/// </summary>
 		public string LastName { get; }
 
 		/// <summary>
-		/// Возвращает возраст человека.
+		/// Возвращает возраст человека
 		/// </summary>
 		public int Age { get; }
 
 		/// <summary>
-		/// Возвращает пол человека.
+		/// Возвращает пол человека
 		/// </summary>
 		public Gender Gender { get; }
 
@@ -62,9 +62,9 @@ namespace Lb1
 		}
 
 		/// <summary>
-		/// Возвращает строковое представление человека.
+		/// Возвращает строковое представление человека
 		/// </summary>
-		/// <returns>Строка, содержащая фамилию, имя, возраст и пол.</returns>
+		/// <returns>Строка, содержащая фамилию, имя, возраст и пол</returns>
 		public override string ToString()
 		{
 			return $"{this.LastName} {this.FirstName}, Возраст: {this.Age}, Пол: {this.Gender}";

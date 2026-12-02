@@ -5,17 +5,17 @@ using System.Text;
 namespace Lb1
 {
 	/// <summary>
-	/// Определяет пол человека.
+	/// Определяет пол человека
 	/// </summary>
 	public enum Gender
 	{
 		/// <summary>
-		/// Мужской пол.
+		/// Мужской пол
 		/// </summary>
 		Male,
 
 		/// <summary>
-		/// Женский пол.
+		/// Женский пол
 		/// </summary>
 		Female
 	}

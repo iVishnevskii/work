@@ -5,14 +5,14 @@ using System;
 namespace Lb1
 {
 	/// <summary>
-	/// Главный класс программы.
+	/// Главный класс программы
 	/// </summary>
 	public class Program
 	{
 		/// <summary>
-		/// Точка входа в программу.
+		/// Точка входа в программу
 		/// </summary>
-		/// <param name="args">Аргументы командной строки.</param>
+		/// <param name="args">Аргументы командной строки</param>
 		private static void Main(string[] args)
 		{
 			// Создаем экземпляр класса Person через конструктор
